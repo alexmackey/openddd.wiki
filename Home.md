@@ -7,3 +7,16 @@ Document how to run an event for current & future organizers
 Record what works when running an event & what is to be avoided
 
 Currently only collaborators may edit this wiki whilst we sketch out the basics although we will be opening this up to everyone shortly.
+
+DDD events run through a number of stages each documented below:
+
+[Planning](Planning)
+Call for content
+Voting
+Agenda published
+Run event
+Debrief
+
+
+
+
