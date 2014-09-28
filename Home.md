@@ -11,7 +11,7 @@ Currently only collaborators may edit this wiki whilst we sketch out the basics 
 DDD events run through a number of stages each documented below:
 
 * [Planning](Planning)
-* [Call for content](CallForContent)
+* [Call for content](Call For Content)
 * [Voting](Voting)
 * [Agenda publication](agenda)
 * [Run event](RunEvent)
