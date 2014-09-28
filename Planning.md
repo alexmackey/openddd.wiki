@@ -2,7 +2,7 @@ During the planning stage the following tasks are undertaken:
 
 * Team formation
 * Date and venue selection
-* Gathering of sponsors
+* Sponsors
 * Updating of website with new details
 * Promotion of event
 
@@ -32,4 +32,14 @@ People can be in more than role is they want.
 * Design
 * Day helpers – Everyone!
 
+# Date and Venue Selection
+We try and run the event roughly the same time each year (late June) which is Australian wintertime. Additionally we try to avoid any major conferences or events happening at the same time.
 
+# Sponsors
+TBC
+
+# Updating of website with new details
+The website is to be updated with the new event date & venue details.
+
+# Promotion of event
+We promote the event by emailing previous attendees, twitter, user groups/talks and word of mouth.
