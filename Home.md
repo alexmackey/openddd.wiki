@@ -1,1 +1,9 @@
-Welcome to the openddd wiki!
+DDD (DeveloperDeveloperDeveloper)  is a non profit community event run by developers for developers. Anyone can submit a session to the event and delegates then vote on the sessions they want to see.
+
+DDD was originally created in the UK but events now exist in the UK, Scotland, Ireland and Australia. 
+
+This wiki has 2 main purposes:
+Document how to run an event for current & future organizers
+Record what works when running an event & what is to be avoided
+
+Currently only collaborators may edit this wiki whilst we sketch out the basics although we will be opening this up to everyone shortly.
