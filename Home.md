@@ -1,6 +1,6 @@
 DDD (DeveloperDeveloperDeveloper)  is a non profit community event run by developers for developers. Anyone can submit a session to the event and delegates then vote on the sessions they want to see.
 
-DDD was originally created in the UK but events now exist in the UK, Scotland, Ireland and Australia. 
+DDD was originally created in the UK but events now exist in the UK, Scotland, Ireland and Australia. This wiki is created from the experiences of the DDD Melbourne team.
 
 This wiki has 2 main purposes:
 Document how to run an event for current & future organizers
@@ -10,12 +10,12 @@ Currently only collaborators may edit this wiki whilst we sketch out the basics 
 
 DDD events run through a number of stages each documented below:
 
-[Planning](Planning)
-Call for content
-Voting
-Agenda published
-Run event
-Debrief
+* [Planning](Planning)
+* [Call for content](CallForContent)
+* [Voting](Voting)
+* [Agenda publication](agenda)
+* [Run event](RunEvent)
+* [Debrief](Debrief)
 
 
 
