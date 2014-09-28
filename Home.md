@@ -14,6 +14,7 @@ DDD events run through a number of stages each documented below:
 * [Call for content](Call For Content)
 * [Voting](Voting)
 * [Agenda publication](Agenda)
+* [Event organisation](Organisation)
 * [Run event](Run Event)
 * [Debrief](Debrief)
 
