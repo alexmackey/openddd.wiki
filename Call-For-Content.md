@@ -15,3 +15,5 @@ Additionally we ask for the following presenter details:
 * Website
 
 Important - all session submissions must be manually approved before being displayed on the website incase of security issues or inflamatory content/language.
+
+Presenters should also be made aware that they may have pictures taken, be filmed etc and to let us know if they do not want to be part of this.
