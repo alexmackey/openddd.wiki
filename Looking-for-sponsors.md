@@ -8,7 +8,7 @@ I am one of the organisers for the conference   “Developer Developer Developer
 
 If you are unfamiliar with the format, it is a full day conference run by developers, for developers. It is a non-profit community focused event and like previous years we will be charging a small fee to cover some expenses and to help encourage people who register to actually turn up. We are also relying heavily on sponsors to cover our costs and we have 4 levels of sponsorships:
 
-Platinum: Provide sponsorship of $4000 or above. This will be  a featured sponsor, and we will have only one Platinum sponsor for the event. As a platinum sponsor, you get the following benefits:
+**Platinum:** Provide sponsorship of $4000 or above. This will be  a featured sponsor, and we will have only one Platinum sponsor for the event. As a platinum sponsor, you get the following benefits:
 ·        Offer to have one speaker in the conference (topic needs to be approved by the organisers)
 ·        Offer to place Company banner on stage during keynote, as well as in other places in the venue
 ·        Logo/company name printed on all name tags
@@ -16,18 +16,18 @@ Platinum: Provide sponsorship of $4000 or above. This will be  a featured sponso
 ·        Logo/company name listed on the website as well as on all email correspondence to attendees
 ·        Access to email addresses/contact details of attendees who agree to share their details
 
-Gold: Provide sponsorship of $2000.00 or above. There are only a limited number of Gold sponsors, and you get the following benefits:
+**Gold:** Provide sponsorship of $2000.00 or above. There are only a limited number of Gold sponsors, and you get the following benefits:
 ·        Offer to place Company banner throughout the venue, except on stage
 ·        Logo/company name printed on all name tags
 ·        Logo/company name printed on Organiser/volunteer T-shirts
 ·        Logo/company name listed on the website as well as on all email correspondence to attendees
 ·        Access to email addresses/contact details of attendees who agree to share their details
 
-Silver: Provide sponsorship between $1000.00 and $2000.00. As a Silver sponsor, you get the following benefits:
+**Silver:** Provide sponsorship between $1000.00 and $2000.00. As a Silver sponsor, you get the following benefits:
 ·        Logo/company name listed on the website
 ·        Access to email addresses/contact details of attendees who agree to share their details
 
-Standard: Provide sponsorship under $1000.00 or offer prizes and giveaways. As a sponsor, you get the following benefits:
+**Standard:** Provide sponsorship under $1000.00 or offer prizes and giveaways. As a sponsor, you get the following benefits:
 ·        Logo/company name listed on the website
 
 This year, we plan to have 3 session tracks and a separate workshop track.
