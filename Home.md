@@ -33,6 +33,7 @@ DDD events run through a number of stages each documented below:
 
 ##Misc
 Important topics that dont fit anywhere else
+* [Website](Website)
 * [Sponsors](Sponsors)
 * [Printing](Printing)
 * [Clothing](Clothing)
