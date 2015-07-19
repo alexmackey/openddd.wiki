@@ -6,6 +6,9 @@ DDD was originally created in the UK but events now exist in the UK, Scotland, I
 
 This wiki is based on the experiences of the DDD Melbourne team who have been running DDD events the last 6 years with around 300 delegates in 2014.
 
+## Disclaimer
+This Wiki represents our experiences but none of us are accountants or lawyers or qualified to offer business advice so please seek appropriate advice as necessary!
+
 This wiki has 2 main purposes:
 * Document how to run an event for current & future organizers
 * Record what works when running an event & what is to be avoided
@@ -23,6 +26,7 @@ DDD events run through a number of stages each documented below:
 * [Agenda publication](Agenda)
 * [Event organisation](Organisation)
 * [Open for registration](Open for registration)
+* [Registration](Registration)
 * [Run event](Run Event)
 * [Debrief](Debrief)
 
@@ -31,5 +35,17 @@ As part of running a conference event/organisation there are some government man
 * [Organisation Setup](Organisation Setup)
 * [Tax, Tax Returns and Annual Statement for consumer affairs](Tax)
 * [Public Liability Insurance](Insurance)
+
+Potential Gotchas
+* [Photo and Filming Permission](Photo and Filming Permission)
+* [Code of Conduct](Code of Conduct)
+
+Example documents
+* [Invoice Template](Invoice Template)
+* [Speaker Acceptance Email](Speaker Acceptance Email)
+* [Speaker Rejection Email](Speaker Rejection Email)
+* [Pre-event Speaker Email](Pre-event Speaker Email)
+* [Potential Sponsor Email](Potential Sponsor Email)
+
 
 
