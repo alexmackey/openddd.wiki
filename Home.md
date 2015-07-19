@@ -28,8 +28,8 @@ DDD events run through a number of stages each documented below:
 
 As part of running a conference event/organisation there are some government mandated tasks that are necessary to carry out:
 
-* [Organisation Setup]
-* [Tax, Tax Returns and Annual Statement for consumer affairs]
-* [Public Liability Insurance]
+* [Organisation Setup](Organisation Setup)
+* [Tax, Tax Returns and Annual Statement for consumer affairs](Tax)
+* [Public Liability Insurance](Insurance)
 
 
