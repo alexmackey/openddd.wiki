@@ -124,3 +124,24 @@ Here is our refund policy:
 No refunds are available. You are welcome to send someone else in your place.
 Please do this through the Eventbrite system. For help on how to do this refer to: http://help.eventbrite.com/customer/en_us/portal/articles/430100-change-the-info-on-your-order-or-ticket                                  
 ```
+
+### Waitlist
+#### Waitlist Settings
+Enable
+Waitlist trigger
+* When "Attendees" sells out
+Maximum waitlist size
+Attendee information to collect
+* Full Name
+* Email Address
+* Phone Number
+* Time to respond 6 hours
+#### Manage Waitlist
+
+### Discount Codes & Access Codes
+#### Access Codes
+
+### Widgets
+You can get the EventBrite widgets for your event here
+
+### Emails to Attendees
