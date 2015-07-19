@@ -4,7 +4,7 @@ DDD (DeveloperDeveloperDeveloper)  is a non profit community event run by develo
 
 DDD was originally created in the UK but events now exist in the UK, Scotland, Ireland and Australia. 
 
-This wiki is based on the experiences of the DDD Melbourne team who have been running DDD events the last 5 years with around 300 delegates in 2014.
+This wiki is based on the experiences of the DDD Melbourne team who have been running DDD events the last 6 years with around 300 delegates in 2014.
 
 This wiki has 2 main purposes:
 * Document how to run an event for current & future organizers
@@ -26,5 +26,10 @@ DDD events run through a number of stages each documented below:
 * [Run event](Run Event)
 * [Debrief](Debrief)
 
+As part of running a conference event/organisation there are some government mandated tasks that are necessary to carry out:
+
+* [Organisation Setup]
+* [Tax, Tax Returns and Annual Statement for consumer affairs]
+* [Public Liability Insurance]
 
 
