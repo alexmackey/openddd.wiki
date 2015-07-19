@@ -39,6 +39,7 @@ As part of running a conference event/organisation there are some government man
 Potential Gotchas
 * [Photo and Filming Permission](Photo and Filming Permission)
 * [Code of Conduct](Code of Conduct)
+* [Working with volunteers](Working with volunteers)
 
 Example documents
 * [Invoice Template](Invoice Template)
