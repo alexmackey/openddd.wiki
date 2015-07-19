@@ -19,6 +19,8 @@ There should only be one Platinum Partner for the conference, and this is what t
 
 ## Gold
 
+It is good to limit the number of Gold sponsors. For DDD Melbourne, we try and limit it to 6
+
 * Offer to place Company banner throughout the venue except on stage
 * Logo/company name printed on all name tags
 * Logo/company name printed on Organiser/volunteer T-shirts
@@ -36,3 +38,8 @@ There should only be one Platinum Partner for the conference, and this is what t
 
 * Access to email addresses/contact details of attendees who agree to share their details
 * Logo/company name listed on the website
+
+
+See Looking for Sponsors
+
+
