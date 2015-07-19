@@ -9,6 +9,7 @@ This wiki is based on the experiences of the DDD Melbourne team who have been ru
 ## Disclaimer
 This Wiki represents our experiences but none of us are accountants or lawyers or qualified to offer business advice so please seek appropriate advice as necessary!
 
+##Wiki Aims
 This wiki has 2 main purposes:
 * Document how to run an event for current & future organizers
 * Record what works when running an event & what is to be avoided
@@ -16,7 +17,7 @@ This wiki has 2 main purposes:
 When we run DDD Melbourne we have the following principals that we have found useful when running the event:
 * Keep the event low cost and run at the weekend so people can attend 
 * Encourage new speakers whilst also balancing the agenda with known good speakers/interesting topics
-* Encorage sponsorship which enables us to keep the event low cost and provides benefits to attendees 
+* Encorage sponsorship which enables us to keep the event low cost and provides benefits to attendees
 
 DDD events run through a number of stages each documented below:
 
