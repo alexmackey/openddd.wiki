@@ -30,6 +30,14 @@ DDD events run through a number of stages each documented below:
 * [Run event](Run Event)
 * [Debrief](Debrief)
 
+##Misc
+Important topics that dont fit anywhere else
+* [Sponsors](Sponsors)
+* [Printing](Printing)
+* [Clothing](Clothing)
+* [Signage](Signage)
+* [Snacks](Snacks)
+
 As part of running a conference event/organisation there are some government mandated tasks that are necessary to carry out:
 
 * [Organisation Setup](Organisation Setup)
