@@ -8,10 +8,12 @@ Volunteers
 * Create final volunteer list
 * Volunteers have coordinator mobile number
 * Double check breakfast booking
+* Create volunteer roster and responsibility
 
 Catering
 * Double check catering booking and obtain contact mobile number
 * Purchase snacks and drinks
+* Signs for what food is vegetarian (optional)
 
 Packing checklist
 * Lanyards, registrations
@@ -21,6 +23,7 @@ Packing checklist
 * Tape, markers, scissors card for putting up signs and posters
 * Extension leads/cords
 * Printed agendas
+* Black bin-bags for rubbish
 
 Afterparty
 * Double check after party booking
