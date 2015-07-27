@@ -39,6 +39,7 @@ Important topics that dont fit anywhere else
 * [Clothing](Clothing)
 * [Signage](Signage)
 * [Snacks](Snacks)
+* [Pre-conf checklist](Pre-conf checklist)
 
 As part of running a conference event/organisation there are some government mandated tasks that are necessary to carry out:
 
