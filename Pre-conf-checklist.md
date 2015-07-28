@@ -7,7 +7,8 @@ Communication
 Volunteers
 * Create final volunteer list
 * Volunteers have coordinator mobile number
-* Double check breakfast booking
+* Double check breakfast booking & provide numbers
+* Arrange for breakfast payment
 * Create volunteer roster and responsibility
 
 Catering
