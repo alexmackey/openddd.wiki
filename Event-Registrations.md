@@ -149,3 +149,10 @@ You can get the EventBrite widgets for your event here
 
 ### Emails to Attendees
 TBC
+
+## Lanyrd
+This year we've integrated with Lanyrd for our session and speaker details. This enables the ability for people to track sessions, speakers and find any follow up coverage. Offline access to Lanyrd is available through their app.
+App Store - https://itunes.apple.com/us/app/lanyrd/id467652813?mt=8
+Google Play Store - https://play.google.com/store/apps/details?id=com.lanyrd.lanyrd&amp;hl=en
+
+Easy sign in through Twitter, LinkedIn or username/password enables people to create personal schedule for the day, meet other attendees and find out about other events of interest. Event information is visible even if people do not have a Lanyrd, Twitter or LinkedIn account.
