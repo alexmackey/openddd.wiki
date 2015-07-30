@@ -138,11 +138,14 @@ Attendee information to collect
 * Phone Number
 * Time to respond 6 hours
 #### Manage Waitlist
+TBC
 
 ### Discount Codes & Access Codes
 #### Access Codes
+TBC
 
 ### Widgets
 You can get the EventBrite widgets for your event here
 
 ### Emails to Attendees
+TBC
