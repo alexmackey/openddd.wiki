@@ -7,6 +7,7 @@
 * 09:45-10:00 - Morning tea (volunteers please come to ATC 09:35)
 * 10:00-10:45 - Session 1 and close registration
 * 10:45-11:00 - Change over 
+* 11:15:12:45 - Natural Whole Foods arrive to setup for lunch
 * 11:00-11:45 - Session 2
 * 11:45-12:00 - Change over
 * 12:00-12:45 - Session 3
