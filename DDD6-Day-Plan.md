@@ -16,6 +16,8 @@
 * 14:30-15:00 - Afternoon tea (volunteers please come to ATC 14:20)
 * 15:00-15:45 - Session 5
 * 15:45-16:00 - Change over and clear up rooms
-* 16:00-16:45 - Locknote
-* 16:45-17:00 - Giveaways
-* 18:00-late  - After party (volunteers assist with clear up and directing delegates to after party venue)
+* 16:00-16:45 - Steve Richards (Xero) to introduce Locknote
+* 16:45-17:30 - Giveaways and wrap up
+* 17:30-late  - 2 teams - Clean up & After party (Peter C to goahead to venue & others to help attendees get to venue)
+
+After party (volunteers assist with clear up and directing delegates to after party venue)
