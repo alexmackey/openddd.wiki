@@ -16,7 +16,7 @@
 * 14:30-15:00 - Afternoon tea (volunteers please come to ATC 14:20)
 * 15:00-15:45 - Session 5
 * 15:45-16:00 - Change over and clear up rooms
-* 16:00-16:45 - Steve Richards (Xero) to introduce Locknote (Paul)
+* 16:00-16:45 - Steve Roberts (Xero) to introduce Locknote (Paul)
 * 16:45-17:30 - Giveaways and wrap up, John Allsop to give away web directions tickets
 * 17:30-late  - 2 teams - Clean up & After party (Peter C to go ahead to venue & others to help attendees get to venue)
 
