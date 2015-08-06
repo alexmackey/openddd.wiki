@@ -1,9 +1,9 @@
 * 06:15-06:30 - Meet for breakfast at The Green at St Columbs, 5 St Columbs St Hawthorn VIC 3122 here is a map link http://bit.ly/ddd-breakfast-venue
-* 06:30-07:30 - Breakfast!
-* 07:30-08:00 - Setup - unload cars to ATC then registration team work with Melissa, remaining people with Alex
+* 06:30-07:15- Breakfast!
+* 07:15-08:00 - Setup - unload cars to ATC then registration team work with Melissa, remaining people with Alex
 * 08:20-08:50 - Registration
-* 08:50-09:00 - Intro and house keeping (Lars), Intro from Swinburne (Raj)
-* 09:00-09:45 - Keynote
+* 08:50-09:00 - Swinburne Intro (Raj), House keeping (Lars)
+* 09:00-09:45 - Keynote (Darrel)
 * 09:45-10:00 - Morning tea (volunteers please come to ATC 09:35)
 * 10:00-10:45 - Session 1 and close registration
 * 10:45-11:00 - Change over 
@@ -16,8 +16,8 @@
 * 14:30-15:00 - Afternoon tea (volunteers please come to ATC 14:20)
 * 15:00-15:45 - Session 5
 * 15:45-16:00 - Change over and clear up rooms
-* 16:00-16:45 - Steve Richards (Xero) to introduce Locknote
+* 16:00-16:45 - Steve Richards (Xero) to introduce Locknote (Paul)
 * 16:45-17:30 - Giveaways and wrap up
-* 17:30-late  - 2 teams - Clean up & After party (Peter C to goahead to venue & others to help attendees get to venue)
+* 17:30-late  - 2 teams - Clean up & After party (Peter C to go ahead to venue & others to help attendees get to venue)
 
 After party (volunteers assist with clear up and directing delegates to after party venue)
