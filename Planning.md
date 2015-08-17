@@ -20,7 +20,7 @@ The executive team is mainly necessary to meet Australian company laws although 
 * Secretary 
 
 ## Event team
-People can be in more than role is they want.
+People can be in more than one role if they want.
 
 * Registration, lanyards and printing
 * Agenda & speaker comms & gifts
