@@ -13,6 +13,7 @@ There should only be one Platinum Partner for the conference, and this is what t
 * Logo/company name printed on all name tags
 * Logo/company name printed on Organiser/volunteer T-shirts
 * Logo/company name listed on the website as well as on all email correspondence to attendees
+* Logo/company name listed on the sponsor slide to be shown in all speaker slide decks
 * Access to email addresses/contact details of attendees who agree to share their details
 * Ability to have a booth at the conference
 
@@ -25,19 +26,20 @@ It is good to limit the number of Gold sponsors. For DDD Melbourne, we try and l
 * Logo/company name printed on all name tags
 * Logo/company name printed on Organiser/volunteer T-shirts
 * Logo/company name listed on the website as well as on all email correspondence to attendees
+* Logo/company name listed on the sponsor slide to be shown in all speaker slide decks
 * Access to email addresses/contact details of attendees who agree to share their details
 * Ability to have a booth at the conference
 
 ## Silver
 
 * Access to email addresses/contact details of attendees who agree to share their details
-* Logo/company name listed on the website
+* Logo/company name listed on the website & on sponsor slide to be shown in all speaker slide decks
 * Ability to have a booth at the conference
 
 ## "Generic" level
 
 * Access to email addresses/contact details of attendees who agree to share their details
-* Logo/company name listed on the website
+* Logo/company name listed on the website & on sponsor slide to be shown in all speaker slide decks
 
 
 See Looking for Sponsors
