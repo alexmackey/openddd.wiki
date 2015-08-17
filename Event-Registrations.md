@@ -43,14 +43,14 @@ The order/registration form has the following questions asked of everyone:
 
 #### Information to collect on Organisers & Volunteers
 Additional custom questions for Organisers & Volunteers
-** Mobile Phone
-** Please choose your preferred hoodie
-** Please choose your preferred DDD Melbourne shirt
+* Mobile Phone
+* Please choose your preferred hoodie
+* Please choose your preferred DDD Melbourne shirt
 
 #### Information to collect on Speakers
 Additional custom question for Speakers
-** Mobile Phone
-** Please choose your preferred DDD Melbourne shirt
+* Mobile Phone
+* Please choose your preferred DDD Melbourne shirt
 
 #### Instructions for your attendees
 ```
