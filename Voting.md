@@ -32,7 +32,7 @@ DDD <Location> Speaker Coordinator
 
 _TODO_
 
-_Must include a link to register for a ticker with eventbrite_
+_Must include a link to register for a ticker with eventbrite and any recording info_
 
 ### Unsuccessful Submission
 
@@ -53,5 +53,3 @@ Cheers,
 <Name>
 
 DDD <Location> Speaker Coordinator
-
-### Recording Info
