@@ -6,7 +6,8 @@ DDD was originally created in the UK but events now exist in the UK, Scotland, I
 
 This wiki is based on the experiences of the DDD Melbourne team who have been running DDD events the last 6 years with around 300 delegates in 2014.
 
-## [Values](Values)
+## Values
+Refer to our [Values](Values)
 
 ## Disclaimer
 This Wiki represents our experiences but none of us are accountants or lawyers or qualified to offer business advice so please seek appropriate advice as necessary!
@@ -16,10 +17,10 @@ This wiki has 2 main purposes:
 * Document how to run an event for current & future organizers
 * Record what works when running an event & what is to be avoided
 
-When we run DDD Melbourne we have the following principals that we have found useful when running the event:
+We use the [values](Values) as guiding principles for running DDD Melbourne:
 * Keep the event low cost and run at the weekend so people can attend 
 * Encourage new speakers whilst also balancing the agenda with known good speakers/interesting topics
-* Encorage sponsorship which enables us to keep the event low cost and provides benefits to attendees
+* Encourage sponsorship which enables us to keep the event low cost and provides benefits to attendees
 
 DDD events run through a number of stages each documented below:
 
@@ -34,7 +35,8 @@ DDD events run through a number of stages each documented below:
 * [Debrief](Debrief)
 
 ##Misc
-Important topics that dont fit anywhere else
+Important topics that don't fit anywhere else
+* [Values] (Values)
 * [Website](Website)
 * [Sponsors](Sponsors)
 * [Printing](Printing)
