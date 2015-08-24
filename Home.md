@@ -6,12 +6,7 @@ DDD was originally created in the UK but events now exist in the UK, Scotland, I
 
 This wiki is based on the experiences of the DDD Melbourne team who have been running DDD events the last 6 years with around 300 delegates in 2014.
 
-## Values
-* It is on a Saturday
-* An open submissions process
-* A democratically chosen agenda
-* We favour/support/encourage new speakers
-* It is affordable
+## [Values]
 
 ## Disclaimer
 This Wiki represents our experiences but none of us are accountants or lawyers or qualified to offer business advice so please seek appropriate advice as necessary!
