@@ -42,6 +42,6 @@ It is good to limit the number of Gold sponsors. For DDD Melbourne, we try and l
 * Logo/company name listed on the website & on sponsor slide to be shown in all speaker slide decks
 
 
-See Looking for Sponsors
+You can find more information about email templates to potential sponsors and confirmed sponsors in [Looking for Sponsors](Looking for Sponsors)
 
 
