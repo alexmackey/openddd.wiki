@@ -1,4 +1,8 @@
+# Sponsorship Prospectus
 
+DDD Brisbane has created a sponsorship prospectus. This should be modified for the appropriate event, then sent to sponsors as a PDF. Styles that use the theme colours have been applied throughout, so changing the theme colours should get you most of the way.
+
+[Download the Sponsorship Prospectus Word Doc here](https://github.com/alexmackey/openddd/blob/master/Sponsorship_Prospectus_2016.docx)
 
 # Sponsor request letter format
 
